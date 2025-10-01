@@ -1,0 +1,98 @@
+Based on the images provided, here is the structured information for generating a portfolio:
+
+***
+
+## 1. Personal & Contact Information (from Home & About)
+
+* **Name:** Deepak Kumar Mohanty
+* **Current Role/Title:** Data Scientist
+* **Summary/Tagline:** Transforming complex data into actionable insights through advanced machine learning, statistical analysis, and data visualization. Passionate about solving real-world problems with cutting-edge AI technologies.
+* **About Me:**
+    * A BCA graduate from Bhadrak Autonomous College and currently a Data Science Intern at Aimerz.ai.
+    * Passionate about data science and AI, exploring ways to solve challenging problems with innovative solutions.
+    * Has hands-on experience with machine learning, statistical analysis, NLP, and generative AI, and enjoys applying these skills to real-world projects.
+    * Proficient in Python, SQL, C/C++, Core Java, and familiar with frameworks and tools like NumPy, Pandas, Matplotlib, Seaborn, Plotly, Scikit-learn, as well as cloud and DevOps tools such as AWS, Azure, Red Hat Linux, CCNA, Jenkins, Docker, Terraform, and n8n.
+    * Goal is to leverage AI and data science to deliver impactful, intelligent solutions.
+* **Metrics:**
+    * Projects Completed: 50+
+    * Years Experience: 3+
+    * Technologies Mastered: 15+ (Skills section suggests 15+ technologies mastered)
+    * Industries Served: 5+
+
+***
+
+## 2. Professional Experience (from About)
+
+| Role | Company | Duration | Description |
+| :--- | :--- | :--- | :--- |
+| **Data Science Intern** | Aimerz.ai | Nov 2024 - Jul 2025 | Built end-to-end data pipelines and deployed ML models like customer segmentation and churn prediction. Developed and also deployed AI Custom chatbots. |
+
+***
+
+## 3. Education (from About)
+
+| Degree/Course | Institution | Duration | Achievements/Focus |
+| :--- | :--- | :--- | :--- |
+| **Bachelor of Computer Applications (BCA)** | Bhadrak Autonomous College | 2021 - 2024 | BCA Graduate (2021-2024) | CGPA: 8.79 | Strong foundation in computing & modernization. |
+| **+2 Science (PCM)** | Sulagna Higher Secondary School | 2019 - 2021 | Achieved 79% in +2 Science (PCM), strengthening core knowledge in Physics, Chemistry, and Mathematics. |
+
+***
+
+## 4. Skills & Expertise (from Skills)
+
+| Category | Technology/Tool | Proficiency (%) |
+| :--- | :--- | :--- |
+| **Programming & Development** | Python | 95% |
+| | C++ | 85% |
+| | C | 80% |
+| | Core Java | 80% |
+| | SQL | 90% |
+| | Git/GitHub | 90% |
+| | HTML | 80% |
+| **Machine Learning & AI** | Scikit-learn | 85% |
+| | TensorFlow | 88% |
+| | PyTorch | 85% |
+| | Keras | 80% |
+| | Deep Learning | 82% |
+| | Generative AI | 80% |
+| | LangChain | 78% |
+| **Data Science & Analytics** | Pandas | 92% |
+| | NumPy | 95% |
+| | Matplotlib | 88% |
+| | Seaborn | 88% |
+| | Plotly | 90% |
+| | Statistical Analysis | 95% |
+| | Project Management | 80% |
+| **Cloud & DevOps** | AWS | 82% |
+| | Azure | 75% |
+| | Red Hat Linux | 80% |
+| | Docker | 90% |
+| | Jenkins | 75% |
+| | Terraform | 70% |
+| | n8n | 70% |
+| **Databases & Tools** | MongoDB | 85% |
+| | SQL | 95% |
+| | Postman API | 80% |
+| | Microsoft Office | 85% |
+| | Linux | 90% |
+| **Specialized Skills** | Natural Language Processing | 90% |
+| | Object-Oriented Programming | 85% |
+| | Creative Problem Solving | 80% |
+| | Leadership | 80% |
+| | Time Management | 80% |
+| | Team Collaboration | 85% |
+
+***
+
+## 5. Projects (from Projects)
+
+| Project Name | Category Tags | Description Summary | Technologies Used (Keywords) |
+| :--- | :--- | :--- | :--- |
+| **Customer Churn Prediction** | Machine Learning, Deep Learning, Web Scraping | A simple web app that predicts whether a customer will churn based on input features, built using Gradient Boosting and Streamlit. (Implied: Focuses on improving business retention and identifying at-risk customers.) | Python, Streamlit, Scikit-learn, XGBoost |
+| **Web Scraping Automation** | Web Scraping, Core Python | Automated web scraping tool to extract structured data from various websites using Python, Selenium, and Beautiful Soup. (Implied: Focuses on data acquisition and cleaning.) | Python, BeautifulSoup, Selenium, Pandas |
+| **Computer Vision for Medical Imaging** | Deep Learning, Computer Vision | A deep learning system for detecting anomalies in medical scans with 95% accuracy, leveraging Convolutional Neural Networks (CNNs). | Python, PyTorch, OpenCV, FastAI |
+| **Scalable ML Pipeline on AWS** | Cloud Projects, MLOps, Machine Learning | Built an end-to-end scalable pipeline for model training, inference, validation, and deployment at scale. | Python, AWS SageMaker, Lambda, S3 |
+| **Core Python Utilities** | Core Python | A collection of core Python scripts for various tasks like data processing, file management, and automation. | Python, Standard Library, OOP, Unit Testing |
+| **Web Data Extraction Dashboard** | Data Extraction, Web Scraping, Analytics | A dashboard for managing and visualizing web data extraction, with scheduling and result visualization. | Python, Flask, Celery, BeautifulSoup |
+| **Time Series Forecasting** | Machine Learning, Time Series | Advanced time series forecasting system for demand prediction using models like ARIMA, Prophet, and LSTM. | Python, Prophet, TensorFlow, Pyty (likely a typo for PyTorch or another framework) |
+| **MLOps Platform** | MLOps, Cloud Projects | Complete MLOps platform for model versioning, testing, and deployment automation using tools like MLflow, Kubernetes, and Docker. | Python, MLflow, Kubernetes, Docker |

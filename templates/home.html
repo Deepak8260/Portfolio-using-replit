@@ -1,17 +1,27 @@
 {% extends "base.html" %}
 
-{% block title %}Home - Data Science Portfolio{% endblock %}
+{% block title %}Deepak Kumar Mohanty - Data Science Portfolio{% endblock %}
 
 {% block content %}
 <section class="hero">
     <div class="hero-content fade-in">
+        <div class="hero-profile-image">
+            <div class="profile-image-wrapper">
+                <div class="profile-image">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="profile-ring ring-1"></div>
+                <div class="profile-ring ring-2"></div>
+            </div>
+        </div>
         <h1 class="hero-title">
-            <span class="typing-text">Hello, I'm a Data Scientist</span>
+            <span class="typing-text">Hello, I'm Deepak Kumar Mohanty</span>
         </h1>
-        <p class="hero-subtitle">Transforming Data into Actionable Insights</p>
+        <p class="hero-subtitle">Data Scientist | AI Enthusiast</p>
         <p class="hero-description">
-            Passionate about machine learning, statistical analysis, and data visualization.
-            I turn complex data into meaningful stories.
+            Transforming complex data into actionable insights through advanced machine learning, 
+            statistical analysis, and data visualization. Passionate about solving real-world problems 
+            with cutting-edge AI technologies.
         </p>
         <div class="hero-buttons">
             <a href="{{ url_for('projects') }}" class="btn btn-primary">View Projects</a>
@@ -40,24 +50,24 @@
             </div>
             <div class="stat-card" data-animate="fade-up" data-delay="100">
                 <div class="stat-icon">
-                    <i class="fas fa-brain"></i>
+                    <i class="fas fa-calendar-alt"></i>
                 </div>
-                <h3 class="stat-number" data-target="15">0</h3>
-                <p class="stat-label">ML Models Deployed</p>
+                <h3 class="stat-number" data-target="3">0</h3>
+                <p class="stat-label">Years Experience</p>
             </div>
             <div class="stat-card" data-animate="fade-up" data-delay="200">
                 <div class="stat-icon">
-                    <i class="fas fa-chart-line"></i>
+                    <i class="fas fa-code"></i>
                 </div>
-                <h3 class="stat-number" data-target="100">0</h3>
-                <p class="stat-label">Data Insights</p>
+                <h3 class="stat-number" data-target="15">0</h3>
+                <p class="stat-label">Technologies Mastered</p>
             </div>
             <div class="stat-card" data-animate="fade-up" data-delay="300">
                 <div class="stat-icon">
-                    <i class="fas fa-award"></i>
+                    <i class="fas fa-industry"></i>
                 </div>
                 <h3 class="stat-number" data-target="5">0</h3>
-                <p class="stat-label">Certifications</p>
+                <p class="stat-label">Industries Served</p>
             </div>
         </div>
     </div>
@@ -71,22 +81,22 @@
                 <div class="expertise-icon">
                     <i class="fas fa-robot"></i>
                 </div>
-                <h3>Machine Learning</h3>
-                <p>Building predictive models using supervised and unsupervised learning techniques</p>
+                <h3>Machine Learning & AI</h3>
+                <p>Building predictive models using advanced ML algorithms, deep learning, and generative AI technologies</p>
             </div>
             <div class="expertise-card" data-animate="fade-up" data-delay="100">
                 <div class="expertise-icon">
-                    <i class="fas fa-chart-bar"></i>
+                    <i class="fas fa-chart-line"></i>
                 </div>
-                <h3>Data Visualization</h3>
-                <p>Creating compelling visualizations to communicate data-driven insights</p>
+                <h3>Statistical Analysis</h3>
+                <p>Expert in statistical modeling, data analysis, and extracting meaningful insights from complex datasets</p>
             </div>
             <div class="expertise-card" data-animate="fade-right" data-delay="200">
                 <div class="expertise-icon">
-                    <i class="fas fa-database"></i>
+                    <i class="fas fa-cloud"></i>
                 </div>
-                <h3>Big Data Analytics</h3>
-                <p>Processing and analyzing large-scale datasets for business intelligence</p>
+                <h3>Cloud & MLOps</h3>
+                <p>Deploying scalable ML pipelines and models on AWS and Azure with Docker, Kubernetes, and CI/CD</p>
             </div>
         </div>
     </div>
