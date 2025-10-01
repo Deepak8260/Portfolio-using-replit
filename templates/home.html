@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Data Science Portfolio{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content fade-in">
+        <h1 class="hero-title">
+            <span class="typing-text">Hello, I'm a Data Scientist</span>
+        </h1>
+        <p class="hero-subtitle">Transforming Data into Actionable Insights</p>
+        <p class="hero-description">
+            Passionate about machine learning, statistical analysis, and data visualization.
+            I turn complex data into meaningful stories.
+        </p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('projects') }}" class="btn btn-primary">View Projects</a>
+            <a href="{{ url_for('contact') }}" class="btn btn-secondary">Get in Touch</a>
+        </div>
+    </div>
+    <div class="hero-animation">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+    </div>
+</section>
+
+<section class="stats-section">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card" data-animate="fade-up">
+                <div class="stat-icon">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h3 class="stat-number" data-target="50">0</h3>
+                <p class="stat-label">Projects Completed</p>
+            </div>
+            <div class="stat-card" data-animate="fade-up" data-delay="100">
+                <div class="stat-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3 class="stat-number" data-target="15">0</h3>
+                <p class="stat-label">ML Models Deployed</p>
+            </div>
+            <div class="stat-card" data-animate="fade-up" data-delay="200">
+                <div class="stat-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 class="stat-number" data-target="100">0</h3>
+                <p class="stat-label">Data Insights</p>
+            </div>
+            <div class="stat-card" data-animate="fade-up" data-delay="300">
+                <div class="stat-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+                <h3 class="stat-number" data-target="5">0</h3>
+                <p class="stat-label">Certifications</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="expertise-section">
+    <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Areas of Expertise</h2>
+        <div class="expertise-grid">
+            <div class="expertise-card" data-animate="fade-left">
+                <div class="expertise-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3>Machine Learning</h3>
+                <p>Building predictive models using supervised and unsupervised learning techniques</p>
+            </div>
+            <div class="expertise-card" data-animate="fade-up" data-delay="100">
+                <div class="expertise-icon">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+                <h3>Data Visualization</h3>
+                <p>Creating compelling visualizations to communicate data-driven insights</p>
+            </div>
+            <div class="expertise-card" data-animate="fade-right" data-delay="200">
+                <div class="expertise-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3>Big Data Analytics</h3>
+                <p>Processing and analyzing large-scale datasets for business intelligence</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

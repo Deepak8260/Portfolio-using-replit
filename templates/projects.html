@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+
+{% block title %}Projects - Data Science Portfolio{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1 class="page-title fade-in">My Projects</h1>
+        <p class="page-subtitle fade-in">Data Science & Machine Learning Work</p>
+    </div>
+</section>
+
+<section class="projects-section">
+    <div class="container">
+        <div class="projects-grid">
+            <div class="project-card" data-animate="fade-up">
+                <div class="project-image">
+                    <div class="project-overlay">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Customer Churn Prediction</h3>
+                    <p>Built a machine learning model to predict customer churn with 92% accuracy using ensemble methods and feature engineering.</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">XGBoost</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-animate="fade-up" data-delay="100">
+                <div class="project-image">
+                    <div class="project-overlay">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Image Classification System</h3>
+                    <p>Developed a deep learning model using CNNs to classify images with 95% accuracy on a custom dataset.</p>
+                    <div class="project-tags">
+                        <span class="tag">TensorFlow</span>
+                        <span class="tag">CNN</span>
+                        <span class="tag">Python</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-animate="fade-up" data-delay="200">
+                <div class="project-image">
+                    <div class="project-overlay">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Sentiment Analysis Tool</h3>
+                    <p>Created an NLP-based sentiment analysis tool to analyze customer reviews and social media posts in real-time.</p>
+                    <div class="project-tags">
+                        <span class="tag">NLP</span>
+                        <span class="tag">BERT</span>
+                        <span class="tag">PyTorch</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-animate="fade-up">
+                <div class="project-image">
+                    <div class="project-overlay">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Sales Forecasting Dashboard</h3>
+                    <p>Interactive dashboard for sales forecasting using time series analysis and ARIMA models with visualization.</p>
+                    <div class="project-tags">
+                        <span class="tag">Time Series</span>
+                        <span class="tag">Plotly</span>
+                        <span class="tag">Dash</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-animate="fade-up" data-delay="100">
+                <div class="project-image">
+                    <div class="project-overlay">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Fraud Detection System</h3>
+                    <p>Implemented anomaly detection algorithms to identify fraudulent transactions with minimal false positives.</p>
+                    <div class="project-tags">
+                        <span class="tag">Anomaly Detection</span>
+                        <span class="tag">Isolation Forest</span>
+                        <span class="tag">Python</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-animate="fade-up" data-delay="200">
+                <div class="project-image">
+                    <div class="project-overlay">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Recommendation Engine</h3>
+                    <p>Built a collaborative filtering recommendation system to suggest products based on user behavior and preferences.</p>
+                    <div class="project-tags">
+                        <span class="tag">Collaborative Filtering</span>
+                        <span class="tag">Matrix Factorization</span>
+                        <span class="tag">Spark</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

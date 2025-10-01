@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}About - Data Science Portfolio{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1 class="page-title fade-in">About Me</h1>
+        <p class="page-subtitle fade-in">My Journey in Data Science</p>
+    </div>
+</section>
+
+<section class="about-section">
+    <div class="container">
+        <div class="about-content">
+            <div class="about-image" data-animate="fade-right">
+                <div class="image-placeholder">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </div>
+            <div class="about-text" data-animate="fade-left">
+                <h2>Data Scientist & Analytics Expert</h2>
+                <p>
+                    I am a passionate data scientist with expertise in machine learning, statistical analysis, 
+                    and data visualization. With a strong foundation in mathematics and computer science, 
+                    I transform complex datasets into actionable business insights.
+                </p>
+                <p>
+                    My journey in data science began with a fascination for patterns and predictions. 
+                    Over the years, I've developed expertise in various ML algorithms, deep learning frameworks, 
+                    and big data technologies. I believe in the power of data to drive innovation and solve 
+                    real-world problems.
+                </p>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <h4>Education</h4>
+                            <p>M.Sc. in Data Science</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-briefcase"></i>
+                        <div>
+                            <h4>Experience</h4>
+                            <p>5+ Years in Data Analytics</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-code"></i>
+                        <div>
+                            <h4>Specialization</h4>
+                            <p>ML & Deep Learning</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="timeline-section">
+    <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Professional Journey</h2>
+        <div class="timeline">
+            <div class="timeline-item" data-animate="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Senior Data Scientist</h3>
+                    <span class="timeline-date">2023 - Present</span>
+                    <p>Leading data science initiatives and building ML models for business optimization</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-animate="fade-left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Data Analyst</h3>
+                    <span class="timeline-date">2021 - 2023</span>
+                    <p>Analyzed large datasets and created dashboards for strategic decision-making</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-animate="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Junior Data Scientist</h3>
+                    <span class="timeline-date">2020 - 2021</span>
+                    <p>Developed predictive models and performed statistical analysis</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
